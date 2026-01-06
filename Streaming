@@ -1,0 +1,101 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Hub de Streaming Gratuito</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      background: #020617;
+      padding: 20px;
+      text-align: center;
+      font-size: 1.4em;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+    }
+    h2 {
+      color: #38bdf8;
+      border-bottom: 1px solid #1e293b;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      margin: 10px 0;
+    }
+    a {
+      color: #a5f3fc;
+      text-decoration: none;
+      font-size: 1.1em;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 10px;
+      font-size: 0.9em;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  🎬 Hub de Streaming Gratuito
+</header>
+
+<section>
+  <h2>📰 Notícias (TV ao vivo)</h2>
+  <ul>
+    <li><a href="https://www.twitch.tv/cnnbrasil" target="_blank">CNN Brasil (Twitch)</a></li>
+    <li><a href="https://www.youtube.com/@JovemPanNews" target="_blank">Jovem Pan News (YouTube)</a></li>
+    <li><a href="https://www.youtube.com/@tvbrasilgov" target="_blank">TV Brasil</a></li>
+  </ul>
+</section>
+
+<section>
+  <h2>⚽ Esportes</h2>
+  <ul>
+    <li><a href="https://www.youtube.com/@CazeTV" target="_blank">CazéTV</a></li>
+    <li><a href="https://www.twitch.tv/esporteinterativo" target="_blank">Esporte Interativo (Twitch)</a></li>
+    <li><a href="https://www.redbull.com/br-pt/live" target="_blank">Red Bull TV</a></li>
+  </ul>
+</section>
+
+<section>
+  <h2>🎭 Filmes e Séries Gratuitos</h2>
+  <ul>
+    <li><a href="https://www.pluto.tv" target="_blank">Pluto TV</a></li>
+    <li><a href="https://www.tubitv.com" target="_blank">Tubi TV</a></li>
+    <li><a href="https://www.vix.com/pt" target="_blank">Vix</a></li>
+    <li><a href="https://www.runtime.tv" target="_blank">Runtime</a></li>
+  </ul>
+</section>
+
+<section>
+  <h2>🧩 Extras Úteis</h2>
+  <ul>
+    <li><a href="https://www.opensubtitles.org/pt" target="_blank">Legendas (OpenSubtitles)</a></li>
+    <li><a href="https://ublockorigin.com/" target="_blank">Bloqueador de Anúncios (uBlock Origin)</a></li>
+  </ul>
+</section>
+
+<footer>
+  Projeto educacional • Apenas links oficiais e gratuitos
+</footer>
+
+</body>
+</html>
